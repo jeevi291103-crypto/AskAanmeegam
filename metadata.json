@@ -1,0 +1,6 @@
+{
+  "name": "Ask Aanmeegam - அருள் · அறிவு · ஆன்மீகம்",
+  "description": "Premium Tamil spiritual platform dedicated to Indian spirituality, Tamil traditions, temple heritage, daily panchangam, and Siddhar wisdom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

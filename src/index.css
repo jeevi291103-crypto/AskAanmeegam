@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  --color-deep-brown: #7A2E1E;
+  --color-dark-chocolate: #3B1F14;
+  --color-rich-chocolate: #6B3A24;
+  --color-caramel: #A67B5B;
+  --color-coral: #FF7A59;
+  --color-light-brown: #D9A18B;
+  --color-soft-cream: #F4E4DC;
+  --color-warm-white: #FFF8F2;
+  --color-mint-highlight: #F4FFF8;
+  --color-surface-white: #FFFFFF;
+}
+
+@layer base {
+  *, ::before, ::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    max-width: 100%;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: #FFF8F2;
+    color: #3B1F14;
+    font-family: 'Poppins', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    max-width: 100%;
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  img, svg, video, canvas, audio, iframe, embed, object {
+    max-width: 100%;
+  }
+
+  /* Language-specific typography configurations */
+  html[lang="ta"] body,
+  .lang-ta {
+    font-family: 'Noto Sans Tamil', 'Poppins', sans-serif;
+    line-height: 1.65;
+    letter-spacing: 0.005em;
+  }
+
+  html[lang="en"] body,
+  .lang-en {
+    font-family: 'Poppins', 'Noto Sans Tamil', sans-serif;
+    line-height: 1.55;
+    letter-spacing: -0.01em;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: 'Cinzel', 'Noto Serif Tamil', serif;
+  }
+
+  html[lang="ta"] h1,
+  html[lang="ta"] h2,
+  html[lang="ta"] h3,
+  html[lang="ta"] h4,
+  .lang-ta h1,
+  .lang-ta h2,
+  .lang-ta h3,
+  .lang-ta h4,
+  .lang-ta .font-heading {
+    font-family: 'Noto Serif Tamil', 'Cinzel', serif;
+    line-height: 1.35;
+  }
+
+  .font-tamil {
+    font-family: 'Noto Sans Tamil', sans-serif;
+  }
+
+  .font-tamil-serif {
+    font-family: 'Noto Serif Tamil', serif;
+  }
+}
+
+/* Reusable Theme Utility Classes */
+.theme-btn-primary {
+  background-color: var(--color-deep-brown);
+  color: var(--color-warm-white);
+  border: 1px solid var(--color-light-brown);
+  transition: background-color 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
+
+.theme-btn-primary:hover {
+  background-color: var(--color-coral);
+  border-color: var(--color-coral);
+  transform: translateY(-1px);
+}
+
+.theme-btn-secondary {
+  background-color: var(--color-rich-chocolate);
+  color: var(--color-warm-white);
+  border: 1px solid var(--color-light-brown);
+  transition: background-color 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
+
+.theme-btn-secondary:hover {
+  background-color: var(--color-coral);
+  border-color: var(--color-coral);
+}
+
+.theme-card {
+  background-color: var(--color-surface-white);
+  border: 1px solid var(--color-light-brown);
+  box-shadow: 0 8px 24px -10px rgba(59, 31, 20, 0.12);
+  transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
+}
+
+.theme-card:hover {
+  border-color: var(--color-coral);
+  box-shadow: 0 12px 28px -10px rgba(122, 46, 30, 0.18);
+}
+
+.theme-divider {
+  border-color: var(--color-light-brown);
+}
+
+/* Aanmeegam Guru Carousel Pagination Dots */
+.guru-slider-pagination .swiper-pagination-bullet {
+  width: 9px;
+  height: 9px;
+  background-color: var(--color-light-brown);
+  opacity: 0.7;
+  border-radius: 9999px;
+  transition: transform 200ms ease, background-color 200ms ease, width 200ms ease;
+  cursor: pointer;
+}
+
+.guru-slider-pagination .swiper-pagination-bullet-active {
+  width: 24px;
+  background-color: var(--color-coral);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
